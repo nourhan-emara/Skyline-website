@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <title>SkyLine</title>
+</head>
+<body>
+    <!-- Start Settings Box -->
+    <div class="settings-box">
+        <div class="toggle-setting" data-aos="fade-right"
+            data-aos-offset="300"
+            data-aos-easing="ease-in-sine">
+            <i class="fa-solid fa-gear"></i>
+        </div>
+        <div class="settings-container">
+            <div class="option-box">
+                <h4>Colors</h4>
+                <ul class="colors-list">
+                    <li class="active" data-color="#EDA35A"></li>
+                    <li data-color="#B2CD9C"></li>
+                    <li data-color="#4B9DA9"></li>
+                    <li data-color="#A62C2C"></li>
+                    <li data-color="#8D5F8C"></li>
+                </ul>
+            </div>
+
+            <div class="option-box">
+                <h4>Random Backgrounds</h4>
+                <div class="random-background">
+                    <button class="yes active" data-background="yes">Yes</button>
+                    <button class="no" data-background="no">No</button>
+                </div>
+            </div>
+
+            <div class="option-box">
+                <h4>Show Bullets</h4>
+                <div class="bullets-option">
+                    <button class="yes active" data-display="show">Yes</button>
+                    <button class="no" data-display="hide">No</button>
+                </div>
+            </div>
+
+            <button class="reset-options">Reset Options</button>
+        </div>
+    </div>
+    <!-- End Settings Box -->
+
+    <!-- Start Nav Bullets -->
+    <div class="nav-bullets" data-aos="zoom-in-up">
+        <div class="bullet" data-section=".landing-page">
+            <div class="tooltip" >Home</div>
+        </div>
+        <div class="bullet" data-section=".about-us">
+            <div class="tooltip" >About Us</div>
+        </div>
+        <div class="bullet" data-section=".skills">
+            <div class="tooltip" >Our Skills</div>
+        </div>
+        <div class="bullet" data-section=".gallery">
+            <div class="tooltip" >Our Gallery</div>
+        </div>
+        <div class="bullet" data-section=".timeline">
+            <div class="tooltip" >Timeline</div>
+        </div>
+        <div class="bullet" data-section=".features">
+            <div class="tooltip" >Features</div>
+        </div>
+        <div class="bullet" data-section=".contact">
+            <div class="tooltip" >Contact</div>
+        </div>
+    </div>
+    <!-- End Nav Bullets -->
+
+    <!--Start Landing Page-->
+    <div class="landing-page" data-aos="zoom-out">
+        <div class="overlay"></div>
+        <div class="header-area">
+            <div class="logo" data-aos="fade-down-right"><h1>SkyLine</h1></div>
+            <div class="links-container">
+                <ul class="links" data-aos="zoom-in">
+                <li><a href="" data-section=".about-us">About</a></li>
+                <li><a href=""  data-section=".skills">Skills</a></li>
+                <li><a href="" data-section=".gallery">Gallery</a></li>
+                <li><a href="" data-section=".features">Features</a></li>
+                <li><a href=""  data-section=".contact">Contact</a></li>
+                </ul>
+                <button class="toggle-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            
+        </div>
+        <div class="introduction-text">
+                <h1 data-aos="zoom-in">We Are <span>Creative</span> Agency</h1>
+                <p data-aos="fade-up">Lorem ipsum dolor sit amet consectetur 
+                    <br/> adipisicing elit. Sint sequi voluptate voluptatibus nostrum <br/>
+                    ipsum est minus? Eum,atque voluptatibus quis.</p>
+            </div>
+    </div>
+    <!--End Landing Page-->
+
+    <!-- Start About Us -->
+    <div class="container"  data-aos="fade-right">
+        <div class="about-us" id="about-us">
+            <div class="info-box">
+                <h2>About Us</h2>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+                Perferendis vitae quis, reiciendis quaerat in ad voluptatum accusantium repudiandae consectetur ullam 
+                obcaecati quibusdam odio beatae. Atque voluptate ex porro laboriosam! Laudantium.</p>
+            </div>
+            <div class="img-box">
+                <img src="imges/about.jpg" alt="">
+            </div>
+        </div>
+    </div>
+    <!-- End About Us -->
+
+    <!-- Start Skills -->
+        <div class="skills" data-aos="fade-left">
+            <div class="container">
+                <h2>Our Skills</h2>
+                <div class="skill-box">
+                    <div class="skill-name">HTML</div>
+                    <div class="skill-progress">
+                        <span class="html" data-progress="90%"></span>
+                    </div>
+                </div>
+                <div class="skill-box">
+                    <div class="skill-name">CSS</div>
+                    <div class="skill-progress">
+                        <span class="css" data-progress="85%"></span>
+                    </div>
+                </div>
+                <div class="skill-box">
+                    <div class="skill-name">JS</div>
+                    <div class="skill-progress">
+                        <span class="js" data-progress="70%"></span>
+                    </div>
+                </div>
+                <div class="skill-box">
+                    <div class="skill-name">Python</div>
+                    <div class="skill-progress">
+                        <span class="python" data-progress="75%"></span>
+                    </div>
+                </div>
+                <div class="skill-box">
+                    <div class="skill-name">PHP</div>
+                    <div class="skill-progress">
+                        <span class="php" data-progress="80%"></span>
+                    </div>
+                </div>
+                <div class="skill-box">
+                    <div class="skill-name">MySQL</div>
+                    <div class="skill-progress">
+                        <span class="mysql" data-progress="65%"></span>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    <!-- End Skills -->
+
+    <!-- Start Gallery -->
+    <div class="gallery" data-aos="fade-right">
+        <div class="container">
+            <h2>Our Gallery</h2>
+            <div class="images-box">
+                <img src="imges/bg1.jpg" alt="Image-01">
+                <img src="imges/bg2.jpg" alt="Image-02">
+                <img src="imges/bg3.jpg" alt="Image-03">
+                <img src="imges/bg4.jpg" alt="Image-04">
+                <img src="imges/bg5.jpg" alt="Image-05">
+                <img src="imges/bg6.jpg" alt="Image-06">
+                <img src="imges/bg7.jpg" alt="Image-07">
+                <img src="imges/bg8.jpg" alt="Image-08">
+                <img src="imges/bg9.jpg" alt="Image-09">
+                <img src="imges/bg10.jpg" alt="Image-10">
+            </div>
+        </div>
+    </div>
+    <!-- End Gallery -->
+
+    <!-- Start TimeLine -->
+    <div class="timeline" data-aos="zoom-in">
+        <div class="container">
+            <div class="timeline-content">
+                <div class="year">2023</div>
+                <div class="left">
+                    <div class="content">
+                        <h3>Testing Heading</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam cumque molestias consequatur aperiam ex itaque deserunt cupiditate
+                            facilis numquam omnis hic aliquam quae veniam temporibus placeat repudiandae ipsum, corporis dolorem!
+                        </p>
+                    </div>
+                </div>
+                <div class="clearfix"></div>
+                <div class="right" >
+                    <div class="content">
+                        <h3>Testing Heading</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam cumque molestias consequatur aperiam ex itaque deserunt cupiditate
+                            facilis numquam omnis hic aliquam quae veniam temporibus placeat repudiandae ipsum, corporis dolorem!
+                        </p>
+                    </div>
+                </div>
+                <div class="clearfix"></div>
+                <div class="year">2022</div>
+                <div class="left">
+                    <div class="content">
+                        <h3>Testing Heading</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam cumque molestias consequatur aperiam ex itaque deserunt cupiditate
+                            facilis numquam omnis hic aliquam quae veniam temporibus placeat repudiandae ipsum, corporis dolorem!
+                        </p>
+                    </div>
+                </div>
+                <div class="right clearfix">
+                    <div class="content">
+                        <h3>Testing Heading</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam cumque molestias consequatur aperiam ex itaque deserunt cupiditate
+                            facilis numquam omnis hic aliquam quae veniam temporibus placeat repudiandae ipsum, corporis dolorem!
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End TimeLine -->
+
+    <!-- Start Features -->
+    <div class="features" data-aos="zoom-out">
+        <h2>Our Features</h2>
+        <div class="container">
+            <div class="feat-box">
+                <img src="imges/feat1.png" alt="">
+                <h4>Feature One</h4>
+                <p>Lorem ipsum dolor sit amet consectetur<br/> adipisicing elit.</p>
+            </div>
+            <div class="feat-box">
+                <img src="imges/feat2.png" alt="">
+                <h4>Feature Tow</h4>
+                <p>Lorem ipsum dolor sit amet consectetur<br/> adipisicing elit.</p>
+            </div>
+            <div class="feat-box">
+                <img src="imges/feat3.png" alt="">
+                <h4>Feature Three</h4>
+                <p>Lorem ipsum dolor sit amet consectetur<br/> adipisicing elit.</p>
+            </div>
+            <div class="feat-box">
+                <img src="imges/feat4.png" alt="">
+                <h4>Feature Four</h4>
+                <p>Lorem ipsum dolor sit amet consectetur<br/> adipisicing elit.</p>
+            </div>
+            <div class="feat-box">
+                <img src="imges/feat5.png" alt="">
+                <h4>Feature Five</h4>
+                <p>Lorem ipsum dolor sit amet consectetur<br/> adipisicing elit.</p>
+            </div>
+            <div class="feat-box">
+                <img src="imges/feat6.png" alt="">
+                <h4>Feature Six</h4>
+                <p>Lorem ipsum dolor sit amet consectetur<br/> adipisicing elit.</p>
+            </div>
+            <div class="clearfix"></div>
+        </div>
+    </div>
+    <!-- End Features -->
+
+    <!-- Strat Testimonials -->
+    <div class="testimoinals" data-aos="zoom-in-up">
+        <div class="container">
+            <h2>Testimonials</h2>
+            <div class="ts-box">
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+                <div class="person-info">
+                    <img src="imges/tes.png" alt="">
+                    <h4>John Doe</h4>
+                    <p>CEO At Company</p>
+                </div>
+            </div>
+            <div class="ts-box">
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+                <div class="person-info">
+                    <img src="imges/tes.png" alt="">
+                    <h4>John Doe</h4>
+                    <p>CEO At Company</p>
+                </div>
+            </div>
+            <div class="ts-box">
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+                <div class="person-info">
+                    <img src="imges/tes.png" alt="">
+                    <h4>John Doe</h4>
+                    <p>CEO At Company</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Testimonials -->
+
+    <!-- Start Contact Us -->
+    <div class="contact">
+        <div class="overlay"></div>
+        <h2 data-aos="fade-up">Contact Us</h2>
+        <div class="container">
+            <form data-aos="fade-up" action="">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <input type="text" placeholder="Subject" required>
+                <textarea placeholder="Your Message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </div>
+    <!-- End Contact Us -->
+
+    <!-- Start Footer -->
+    <footer data-aos="zoom-in">
+        <div class="container">
+            <div class="box">
+                <h3>SkyLine</h3>
+                <ul class="social">
+                    <li>
+                        <a href="#" class="facebook" >
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="twitter" >
+                            <i class="fa-brands fa-twitter"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="youtube" >
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+                    </li>
+                </ul>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Temporibus nulla rem, dignissimos iste aspernatur</p>
+            </div>
+            <div class="box">
+                <ul class="icons">
+                    <li>
+                        <i class="fa-solid fa-angles-right"></i>
+                        <a href="#">Important Link 1</a>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-angles-right"></i>
+                        <a href="#">Important Link 2</a>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-angles-right"></i>
+                        <a href="#">Important Link 3</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="box">
+                <div class="line">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div class="info">Egypt, Giza, Inside The Sphinx, Room Number 220</div>
+                </div>
+                <div class="line">
+                    <i class="fa-regular fa-clock"></i>
+                    <div class="info">Business Hours: From 10:00 To 18:00</div>
+                </div>
+                <div class="line">
+                    <i class="fa-solid fa-phone-volume"></i>
+                    <div class="info">
+                        <span>+20123456789</span>
+                        <span>+20198765432</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <p class="copyright">Created By Nourhan</p>
+    </footer>
+    <!-- End Footer -->
+
+
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
